@@ -2,7 +2,7 @@ Welcome to the wiki!
 
 ### Code
 * Created CaseManagerWizard To enter the case manager details
-  * [Image URL](https://raw.githubusercontent.com/snehajingar/fcyn/master/CaseManaerWizard.png){:target="_blank"}
+  * [Image URL](https://raw.githubusercontent.com/snehajingar/fcyn/master/CaseManaerWizard.png)
 * Created CaseManager Extension For Contact Controller
 * Created CaseManagerTest with 94% Test Coverage
 * Created Contact_verification Trigger To Validate the data
