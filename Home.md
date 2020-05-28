@@ -23,6 +23,7 @@ Welcome to the wiki!
   * [Image URL](https://raw.githubusercontent.com/snehajingar/fcyn/master/TaskCreated.png)
 
 ### Accounts Created
+  * [Image URL](https://raw.githubusercontent.com/snehajingar/fcyn/master/Account_WithCaseManagerQuickAction.png)
   * [Image URL](https://raw.githubusercontent.com/snehajingar/fcyn/master/Test_Account_Case_On_Hold.png)
   * [Image URL](https://raw.githubusercontent.com/snehajingar/fcyn/master/Test_Account_SR.png)
 
