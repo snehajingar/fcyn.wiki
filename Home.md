@@ -20,7 +20,7 @@ Welcome to the wiki!
 ### Contacts Created Through CaseManagerWizard
 
 ### Call Wizard Used For - Process Builder - Email alerts when Patient passes away
-* [Image URL](https://github.com/snehajingar/fcyn/blob/master/CallWizard_AssoicatedWithProcessBuilderPatientPassedAway.png)
+* [Image URL](https://raw.githubusercontent.com/snehajingar/fcyn/master/CallWizard_AssoicatedWithProcessBuilderPatientPassedAway.png)
 
 
 
