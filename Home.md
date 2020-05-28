@@ -3,9 +3,13 @@ Welcome to the wiki!
 ### Code
 * Created CaseManagerWizard To enter the case manager details
   * [Image URL](https://raw.githubusercontent.com/snehajingar/fcyn/master/CaseManaerWizard.png)
+  * [Code File](https://github.com/snehajingar/fcyn/blob/master/CaseManagerWizard.vfp)
 * Created CaseManager Extension For Contact Controller
+  * [Code File](https://github.com/snehajingar/fcyn/blob/master/CaseManager.apxc)
 * Created CaseManagerTest with 94% Test Coverage
+  * [Code File](https://github.com/snehajingar/fcyn/blob/master/CaseManagerTest.apxc)
 * Created Contact_verification Trigger To Validate the data
+  * [Code File](https://github.com/snehajingar/fcyn/blob/master/Contact_verification.apxt)
 
 ### Admin/Config
 * Process Builder - Alerts When A SR Has Status “Case On Hold” And Reason “Compliance Concern”
