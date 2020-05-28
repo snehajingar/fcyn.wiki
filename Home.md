@@ -8,8 +8,11 @@ Welcome to the wiki!
 
 ### Admin/Config
 * Process Builder - Alerts When A SR Has Status “Case On Hold” And Reason “Compliance Concern”
+![](https://github.com/snehajingar/fcyn/blob/master/Process_Builder_Alerts_When_A_SR_Has_Status.png)
 * Process Builder - Email alerts when Patient passes away
+![](https://github.com/snehajingar/fcyn/blob/master/Process_Builder_Patient_Passed_Away.png)
 * Added Task For SR
+![](https://github.com/snehajingar/fcyn/blob/master/TaskCreated.png)
 
 
 
